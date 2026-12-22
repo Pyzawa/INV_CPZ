@@ -1,0 +1,13 @@
+{
+  "name": "registro-produccion-vitalicio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "zod": "^4.0.0"
+  }
+}

@@ -1,0 +1,1 @@
+{ "name": "Registro de producción Vitalicio", "short_name": "Producción", "start_url": "/", "display": "standalone", "background_color": "#f5f0e6", "theme_color": "#0d1b2e", "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml" }] }
