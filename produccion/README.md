@@ -33,10 +33,10 @@ Conecta este repositorio con **Base directory** `produccion`. En **Environment v
 |---|---|
 | `APPS_SCRIPT_URL` | La URL `/exec` del paso anterior |
 | `APPS_SCRIPT_SECRETO` | El secreto que mostró `configurar` |
-| `ANTHROPIC_API_KEY` | Clave de la API de Claude, para leer las facturas |
 | `CLAVE_REGISTRO` | Clave del equipo de cocina (mínimo 6 caracteres) |
 | `CLAVE_ADMIN` | Clave de administración (mínimo 10 caracteres) |
-| `SESION_SECRETO` | Texto largo al azar. Cambiarlo cierra todas las sesiones |
+
+La lectura de facturas usa el [AI Gateway de Netlify](https://docs.netlify.com/build/ai-gateway/overview/): no necesita clave propia y consume créditos del plan. Se activa después de la primera publicación. Para usar una cuenta propia de Claude, agrega `ANTHROPIC_API_KEY`.
 
 Vuelve a publicar después de cargarlas. Ninguna va en el código ni en el navegador.
 

@@ -16,7 +16,7 @@ export function variable(nombre) {
   return valor;
 }
 
-const firmar = (texto) => createHmac('sha256', variable('SESION_SECRETO')).update(texto).digest('base64url');
+const firmar = (texto) => createHmac('sha256', `sesion:${variable('APPS_SCRIPT_SECRETO')}`).update(texto).digest('base64url');
 
 function iguales(a, b) {
   const x = createHmac('sha256', 'comparar').update(String(a)).digest();

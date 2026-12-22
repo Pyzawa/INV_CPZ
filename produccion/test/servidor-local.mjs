@@ -19,7 +19,7 @@ export async function levantar({ puerto = 0, factura, lecturas = [] } = {}) {
   });
   const p = await escuchar(externo);
   Object.assign(process.env, {
-    CLAVE_REGISTRO: 'cocina-prueba', CLAVE_ADMIN: 'admin-prueba-local', SESION_SECRETO: 'solo-para-pruebas', APPS_SCRIPT_URL: `http://127.0.0.1:${p}/planilla`,
+    CLAVE_REGISTRO: 'cocina-prueba', CLAVE_ADMIN: 'admin-prueba-local', APPS_SCRIPT_URL: `http://127.0.0.1:${p}/planilla`,
     APPS_SCRIPT_SECRETO: planilla.secreto, ANTHROPIC_API_KEY: 'prueba', ANTHROPIC_BASE_URL: `http://127.0.0.1:${p}`,
   });
   const funciones = {};
